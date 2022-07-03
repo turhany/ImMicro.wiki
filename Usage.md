@@ -1,3 +1,4 @@
+#### Before Usage
 * If you want to use local environment, you need to update Redis and PostgreSql connection strings in API project  (appsettings.json)    
     * **DBConnectionString** field for PostgreSql
     * **RedisConnectionString** field for DistributedCache
