@@ -15,3 +15,13 @@
 * Also project has ready to run **Docker support**
     * **docker-compose file store in solution directory**
     * All connection string stores in appsettings.DockerCompose.json environment file
+
+#### For local Development - Docker Run Codes
+* **PostgreSQL >**  docker run --name postgressqlcontainer -p 5432:5432 -e POSTGRES_PASSWORD=123456789.tY -d postgres
+* **Redis >** docker run --name redis -p 6379:6379 -d redis --requirepass 123456789.tY
+* **RabbitMQ >** docker run -d --hostname rabbitmq --name rabbitmq -p 15672:15672 -p 5672:5672 rabbitmq:3.10.1-management 
+    * Default username and password: guest
+
+#### GUI's
+* For PostgreSQL > https://dbeaver.io
+* For Redis > https://github.com/qishibo/AnotherRedisDesktopManager
