@@ -1,0 +1,1 @@
+This is a simple/reusable micro/macro service template/playground project.
