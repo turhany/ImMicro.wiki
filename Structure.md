@@ -9,4 +9,4 @@
 - **Messaging/Consumer:** Message service(RabbitMQ) implementation project
 - **ScheduleService:** Schedule tasks project   
 - **Tests:** Unit and Benchmark test projects   
-![alt tag](../Files/solutiondiagram.jpg)  
+![alt tag](https://github.com/turhany/ImMicro/Files/solutiondiagram.jpg)  
