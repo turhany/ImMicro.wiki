@@ -1,4 +1,3 @@
-#### Structure
 - **API:** Endpoint project for client usage  
 - **Business:** Project for business logic        
 - **Common:** Cross cutting consern items (like cache, lock...)   
@@ -10,4 +9,4 @@
 - **Messaging/Consumer:** Message service(RabbitMQ) implementation project
 - **ScheduleService:** Schedule tasks project   
 - **Tests:** Unit and Benchmark test projects   
-![alt tag](Files/solutiondiagram.jpg)  
+![alt tag](../Files/solutiondiagram.jpg)  
